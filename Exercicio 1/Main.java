@@ -12,7 +12,7 @@ public class Main {
         // 3 Etapa: chamar o metodo determinarValorEntrega() que não aceita parâmetro, pois a regra de cálculo do valor da entrega está definido na classe
         Wellington.determinarValorEntrega();
 
-        // o mesmo vale para as outras modalidades
+        // o mesmo processo vale para as outras modalidades
 
         Transportador Josias = new Transportador();
         Josias.transportar(new FabricaMaritimo());
