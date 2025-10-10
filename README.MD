@@ -1,6 +1,5 @@
 # Padrões de Projeto - Exercícios
-
-Este README.md contém o motivo da escolha dos padrões de projeto e ao final a modelagem das classes padrão UML contida em um arquivo draw.io.
+Este README.md contém o motivo das escolhas dos padrões de projeto e ao final a modelagem das classes no padrão UML em um arquivo draw.io.
 
 ## Exercício 1: Tipos de transporte
 
